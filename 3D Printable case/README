@@ -1,0 +1,23 @@
+A simple Bill of Materials needed for the assembly:
+
+Printed parts
+
+Part  -	Qty - 	Print orientation	Notes
+bezel  - 	1	  - face down	no supports
+plate  - 1 -  	plate on bed, walls up	208.8 × 119.8 mm
+lid  - 1  -	inside face on bed, pyramids up	no supports
+spacers -	4	 - flat	4 mm tall
+
+
+
+Screws and fasteners
+
+What,	Qty,	Where	Why this size
+M3 × 10,	4	plate → display metal frame, through the spacers	2.5 mm plate + 4 mm spacer leaves ~3.5 mm in the frame's thread. Make sure the tip doesn't touch the screen.
+M3 × 10 (self-tapping, or machine screw cutting its own thread),	4,	plate → bezel end walls	2.6 mm pilot holes, 8 mm deep
+M3 × 10, countersunk	4	lid → box corner pillars,	countersunk so straps lie flat; 6 mm into a 12 mm pilot hole
+M2.5 × 25 male-female standoff,	4	Pi → GPIB4PI,	the male end goes through the Pi into the display's standoffs
+M2.5 × 5–6,	4,	GPIB4PI → top of the standoffs	
+Display's own M2.5 standoffs	4	display → Pi	came with the display
+M4 heat-set insert, ~8 mm long (5.6 mm hole)	2	feet	optional, only for screwing the case down
+M4 screw, length to suit	2	surface → foot inserts	optional
