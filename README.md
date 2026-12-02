@@ -20,7 +20,7 @@ but has not been tested on a real instrument.
 
 | Part | Notes |
 |---|---|
-| Raspberry Pi 4 Model B | 2 GB is enough |
+| Raspberry Pi 4 Model B | 1 GB is enough |
 | GPIB4PI board, rev 2.x | [Lightside Instruments](https://lightside-instruments.com/product/gpib4pi/). Rev 1.1 also works with `--pin-map gpib4pi-1.1` |
 | Official Raspberry Pi 7" Touch Display (v1, 800×480) | other screens work: change `GUI_ARGS` in `~/.config/ando_osa/launch.conf` |
 | microSD card, 16 GB or larger | |
